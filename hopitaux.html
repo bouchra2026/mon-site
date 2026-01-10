@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Hôpitaux - Don de Sang</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      /* تنسيق الجدول داخل hopitaux فقط */
+      .hospitals table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+      }
+
+      .hospitals th,
+      .hospitals td {
+        border: 1px solid #ccc;
+        padding: 12px;
+        text-align: center;
+      }
+
+      .hospitals th {
+        background-color: #a4161a;
+        color: white;
+      }
+
+      .hospitals tr:nth-child(even) {
+        background-color: #f5f5f5;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="index.html"><i class="fas fa-home"></i> Accueil</a>
+      <a href="inscription.html"><i class="fas fa-user-plus"></i> S'inscrire</a>
+      <a href="formulaire.html"><i class="fas fa-file-alt"></i> Formulaire</a>
+      <a href="hopitaux.html"><i class="fas fa-hospital"></i> Hôpitaux</a>
+      <a href="demandes.php"><i class="fas fa-list"></i> Demandes</a>
+      <a href="statistiques.php"
+        ><i class="fas fa-chart-bar"></i> Statistiques</a
+      >
+      <a href="apropos.html"><i class="fas fa-info-circle"></i> À propos</a>
+    </nav>
+
+    <section class="hospitals">
+      <h1>Liste des Hôpitaux</h1>
+      <table>
+        <tr>
+          <th>Nom de l'hôpital</th>
+          <th>Adresse</th>
+          <th>Téléphone</th>
+          <th>Wilaya</th>
+        </tr>
+        <tr>
+          <td>Hôpital Mustapha</td>
+          <td>Alger Centre</td>
+          <td>021 123 456</td>
+          <td>Alger</td>
+        </tr>
+        <tr>
+          <td>Clinique El Yasmine</td>
+          <td>Oran</td>
+          <td>041 987 654</td>
+          <td>Oran</td>
+        </tr>
+        <tr>
+          <td>CHU Bab El Oued</td>
+          <td>Alger Ouest</td>
+          <td>021 654 321</td>
+          <td>Alger</td>
+        </tr>
+        <tr>
+          <td>Hôpital Ibn Rochd</td>
+          <td>Constantine</td>
+          <td>031 112 233</td>
+          <td>Constantine</td>
+        </tr>
+        <tr>
+          <td>Clinique El Amal</td>
+          <td>Annaba</td>
+          <td>038 556 789</td>
+          <td>Annaba</td>
+        </tr>
+      </table>
+    </section>
+
+    <footer class="footer">
+      <p>&copy; 2026 Don de Sang. Tous droits réservés.</p>
+      <p>Contact: contact@dondesang.com | Téléphone: 0555 123 456</p>
+    </footer>
+  </body>
+</html>
