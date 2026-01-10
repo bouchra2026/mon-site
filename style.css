@@ -1,0 +1,408 @@
+/* ---------- الخطوط والألوان العامة ---------- */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f4f9; /* خلفية ناعمة */
+  color: #333;
+  margin: 0;
+  padding: 70px 0 0 0; /* Padding للـ Navbar الثابت */
+}
+
+/* ---------- الهيدر والقائمة ---------- */
+header,
+.navbar {
+  background: #a4161a;
+  color: #fff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.navbar a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  background-color: #8a0f1b;
+  color: #ffd700;
+}
+
+.navbar.scrolled {
+  background-color: #8a0f1b;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* ---------- Hero Section ---------- */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(rgba(177, 18, 38, 0.6), rgba(177, 18, 38, 0.6)),
+    url("../images/sang.jpg") no-repeat center center;
+  background-size: cover;
+  color: white;
+}
+
+/* ---------- العنوان الرئيسي في Hero ---------- */
+.hero h1 {
+  font-family: "Playfair Display", serif; /* خط مزخرف */
+  font-style: italic; /* مائل */
+  font-weight: 900; /* عريض جداً */
+  color: #b11226; /* أحمر دموي */
+  text-align: center; /* موسّط أفقياً */
+  font-size: 60px; /* حجم كبير */
+  margin: 0 auto 10px auto; /* الهوامش */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 150px; /* ارتفاع لتوسيط عمودي */
+}
+
+/* ---------- العبارة تحت العنوان الرئيسي ---------- */
+.hero h2 {
+  font-family: "Arial", sans-serif;
+  font-size: 24px;
+  font-style: italic;
+  color: #fff; /* أبيض لتباين مع الخلفية */
+  text-align: center; /* موسّط */
+  margin-top: 10px;
+}
+
+/* ---------- Buttons ---------- */
+button,
+.btn,
+.btn-submit {
+  display: inline-block;
+  width: 100%;
+  padding: 14px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  background-color: #a4161a;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+button:hover,
+.btn:hover,
+.btn-submit:hover {
+  background-color: #d90429;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* ---------- Forms ---------- */
+form,
+.registration,
+.request-form,
+.form-container {
+  background-color: #fff0f0;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  max-width: 450px;
+  margin: 30px auto;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+label {
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #555;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+select {
+  width: 100%;
+  padding: 12px;
+  margin: 5px 0 15px 0;
+  border-radius: 8px;
+  border: 2px solid #ccc;
+  font-size: 16px;
+  transition: 0.3s;
+  box-sizing: border-box;
+}
+
+input:focus,
+select:focus {
+  border-color: #a4161a;
+  outline: none;
+  box-shadow: 0 0 8px rgba(164, 22, 26, 0.3);
+}
+
+/* ---------- Messages ---------- */
+#error-message,
+.error-message {
+  display: block;
+  color: red;
+  font-size: 0.85rem;
+  margin-top: 5px;
+  min-height: 18px;
+}
+
+#demandeMessage,
+#formMessage {
+  margin-top: 15px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* ---------- Loader ---------- */
+#loader,
+#loaderInscription {
+  margin-top: 10px;
+  color: #a4161a;
+  font-weight: bold;
+  font-size: 18px;
+  animation: blink 1s linear infinite;
+}
+
+@keyframes blink {
+  0%,
+  50%,
+  100% {
+    opacity: 1;
+  }
+  25%,
+  75% {
+    opacity: 0;
+  }
+}
+/* ---------- Cards / Sections ---------- */
+.hospitals,
+.requests-list,
+.statistics,
+.about {
+  width: 90%;
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #f5f5f5;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* ---------- توسيط جميع العناوين في الصفحات ---------- */
+.registration h1,
+.request-form h1,
+.hospitals h1,
+.requests-list h1,
+.statistics h1,
+.about h1 {
+  text-align: center; /* موسّط أفقياً */
+  font-size: 36px; /* حجم مناسب */
+  font-family: "Playfair Display", serif; /* خط مزخرف */
+  font-style: italic; /* مائل */
+  color: #b11226; /* أحمر دموي موحد */
+  margin-bottom: 20px;
+}
+
+.requests-list table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.requests-list th,
+.requests-list td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.requests-list th {
+  background-color: #a4161a;
+  color: white;
+}
+
+.statistics ul,
+.hospitals ul {
+  list-style: none;
+  padding: 0;
+}
+
+.statistics li,
+.hospitals li {
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+  font-size: 18px;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  background-color: #8a0f1b;
+  color: #fff5f5;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 50px;
+}
+
+.footer p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 768px) {
+  .navbar a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  .registration,
+  .request-form,
+  .hospitals,
+  .requests-list,
+  .statistics,
+  .about,
+  .form-container {
+    width: 90%;
+    padding: 15px;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .hero h2 {
+    font-size: 18px;
+  }
+
+  .btn,
+  .btn-submit {
+    padding: 12px 20px;
+    font-size: 16px;
+  }
+}
+
+/* ---------- Gradient for Section Titles ---------- */
+.registration h1,
+.request-form h1,
+.hospitals h1,
+.requests-list h1,
+.statistics h1,
+.about h1 {
+  background: linear-gradient(90deg, #a4161a, #f9dcdc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+/* ========== Statistiques Page Enhancements ========== */
+
+/* صندوق الإحصائيات */
+.statistics {
+  background: linear-gradient(135deg, #fff5f5, #fdfdfd);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* نص المجموع */
+.statistics p {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  color: #8a0f1b;
+  margin-bottom: 25px;
+}
+
+/* جدول الإحصائيات */
+.statistics table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* رؤوس الجدول */
+.statistics th {
+  background: linear-gradient(90deg, #a4161a, #d90429);
+  color: #fff;
+  font-size: 18px;
+  padding: 14px;
+}
+
+/* خلايا الجدول */
+.statistics td {
+  padding: 12px;
+  font-size: 17px;
+  color: #333;
+  border-bottom: 1px solid #ddd;
+}
+
+/* تمييز النسبة المئوية */
+.statistics td:last-child {
+  font-weight: bold;
+  color: #a4161a;
+}
+
+/* تأثير hover على الصف */
+.statistics tr:hover {
+  background-color: #ffeaea;
+  transition: 0.3s;
+}
+
+/* صف فارغ */
+.statistics tr td[colspan] {
+  text-align: center;
+  font-style: italic;
+  color: #777;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .statistics table,
+  .statistics thead,
+  .statistics tbody,
+  .statistics th,
+  .statistics td,
+  .statistics tr {
+    display: block;
+  }
+
+  .statistics tr {
+    margin-bottom: 15px;
+  }
+
+  .statistics th {
+    display: none;
+  }
+
+  .statistics td {
+    text-align: right;
+    padding-left: 50%;
+    position: relative;
+  }
+
+  .statistics td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 15px;
+    font-weight: bold;
+    color: #a4161a;
+  }
+}
